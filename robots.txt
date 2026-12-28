@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+
+# AI / LLM Context
+# Structured summary available at https://samimnaser.github.io/llms.txt
+
 Sitemap: https://samimnaser.github.io/sitemap.xml

@@ -1,0 +1,55 @@
+# SK Samim Naser
+
+> Computer Science undergraduate and software developer based in India, building digital products, frontend architectures, and developer tools.
+
+Canonical URL: https://samimnaser.github.io/
+
+## About
+
+SK Samim Naser is a B.Tech Computer Science & Engineering student based in India. His journey started with Java and problem-solving, expanding into React, TypeScript, modern web interfaces, backend APIs, and systems architecture. He is currently open to engineering internships, collaborative open-source projects, and technical discussions.
+
+## Core Focus
+
+- **Primary Focus:** Frontend Architecture & UI/UX Engineering
+- **Core Theory:** Data Structures & Algorithms, Object-Oriented Programming
+- **Methodology:** Local-First & Minimalist Software Design
+
+## Technical Capabilities
+
+### Languages & Computer Science
+- Java (OOP, systems fundamentals)
+- C (low-level memory management, pointers, data structures)
+- Python (scripting, algorithm design, data structures)
+- JavaScript (ES6+) & TypeScript (strict static typing, interfaces, generics)
+- Dart
+- SQL (relational querying, schema design, database transactions)
+- Data Structures & Algorithms (trees, graphs, dynamic programming, complexity analysis)
+
+### Frontend & Interface Engineering
+- React (component architecture, hooks, state patterns)
+- HTML5 & Semantic Web (accessibility / a11y)
+- Tailwind CSS & CSS3 (Grid, Flexbox, custom properties)
+- GSAP, ScrollTrigger & Lenis (scroll-linked motion choreography)
+
+### Backend & Developer Tooling
+- FastAPI & Flask (REST APIs, Pydantic schemas, microservices)
+- MySQL & Relational Databases
+- Git & GitHub, Docker, Vite, Zsh / Shell
+
+## Journey & Highlights
+
+- **2026 — Present | B.Tech in Computer Science & Engineering (India):** Strengthening core computing fundamentals with C, exploring system architecture, and building independent frontend & tooling projects.
+- **2025 | Frontend Development & UI/UX (Independent Developer, India):** Focused on HTML, CSS, JavaScript, interface composition, prototyping, and interactive web applications.
+- **2022 — 2024 | Programming & Problem Solving (India):** Started with Java, OOP, Python, and SQL; won the **Rhapsody 2024** inter-school hackathon as part of a two-person team solving a DSA challenge evaluated on time and space complexity.
+
+## Selected Works
+
+Public portfolio repositories are hosted on GitHub under the `portfolio` topic:
+- GitHub Repositories: https://github.com/SamimNaser?tab=repositories
+
+## Contact & Profiles
+
+- **Email:** samim.codespace@gmail.com
+- **GitHub:** https://github.com/SamimNaser
+- **LinkedIn:** https://linkedin.com/in/sk-samim-naser
+- **Instagram:** https://instagram.com/samimnaser_
